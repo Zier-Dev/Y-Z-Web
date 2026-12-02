@@ -1,6 +1,29 @@
 import logo from "../assets/Y&Z_LogoOnly.png";
+import { Link, useLocation } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { FaFacebook } from "react-icons/fa";
+import { SiGmail } from "react-icons/si";
 
 function Footer() {
+ const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
+
+  const closeMenu = () => setMenuOpen(false);
+
+  useEffect(() => {
+    if (location.pathname === "/" && location.hash) {
+      requestAnimationFrame(() => {
+        document.getElementById(location.hash.slice(1))?.scrollIntoView({
+          behavior: "smooth",
+        });
+      });
+    }
+  }, [location]);
+
+
+
+
+
   return (
     <footer className="footer">
       <div className="footer-main">
@@ -22,6 +45,7 @@ function Footer() {
           <a href="#services">Services</a>
           <a href="#about">About Us</a>
           <a href="#contact">Contact</a>
+        <Link to="/systems" onClick={closeMenu}>Systems</Link>
         </div>
 
         <div className="footer-links">
@@ -34,11 +58,23 @@ function Footer() {
 
         <div className="footer-links">
           <h4>GET IN TOUCH</h4>
-          <a href="mailto:yourbusiness@email.com">
-            Email Us ↗
-          </a>
-          <a href="#contact">Start a Project ↗</a>
+           <a href="https://www.facebook.com/profile.php?id=61596883330130" target="_blank" rel="noreferrer">
+                      <FaFacebook />
+                      <span>Facebook</span>
+                    </a>
+            <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=yz.digistudios@gmail.com"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <SiGmail />
+                <span>Gmail</span>
+              </a>
+
+         
         </div>
+
+
       </div>
 
       <div className="footer-bottom">

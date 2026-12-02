@@ -6,45 +6,68 @@ function About() {
         <span className="section-label">WHO WE ARE</span>
 
         <h2>
-          Making Technology
+          Our Vision & 
           <br />
-          <span>Work For Everyone.</span>
+          <span>Mission.</span>
         </h2>
 
-        <p>
-          We are a small software development team passionate
-          about creating quality software solutions.
-          We believe that every business deserves access
-          to reliable and affordable technology.
-        </p>
+        <div className="about-statement">
+          <h3>Our Vision</h3>
+          <p>
+            To make quality digital solutions accessible to everyone by
+            building reliable, useful, and affordable software.
+          </p>
+        </div>
 
-        <p>
-          Our goal is to turn ideas into practical solutions
-          that make everyday business operations easier.
-        </p>
+        <div className="about-statement">
+          <h3>Our Mission</h3>
+          <p>
+            To create software and digital services that help individuals
+            and businesses grow through simple, reliable, and affordable
+            technology.
+          </p>
+        </div>
 
-        <a href="#contact" className="btn-primary">
-          Work With Us ↗
-        </a>
       </div>
 
       <div className="about-values">
+        <span className="section-label">WHAT WE STAND FOR</span>
+        <h3>Our Core Values</h3>
+
         <div className="value-box">
           <span>01</span>
           <h3>Quality</h3>
-          <p>We focus on creating reliable and useful solutions.</p>
+          <p>Reliable, well-made products.</p>
         </div>
 
         <div className="value-box">
           <span>02</span>
           <h3>Affordability</h3>
-          <p>We believe good software should be accessible.</p>
+          <p>Accessible services without compromising quality.</p>
         </div>
 
         <div className="value-box">
           <span>03</span>
-          <h3>Commitment</h3>
-          <p>We work to understand and meet your needs.</p>
+          <h3>Passion</h3>
+          <p>Dedication in every project.</p>
+        </div>
+
+        <div className="value-box">
+          <span>04</span>
+          <h3>Innovation</h3>
+          <p>Continuous learning and better solutions.</p>
+        </div>
+
+        <div className="value-box">
+          <span>05</span>
+          <h3>Integrity</h3>
+          <p>Honesty, transparency, and trust.</p>
+        </div>
+
+        <div className="value-box">
+          <span>06</span>
+          <h3>Collaboration</h3>
+          <p>Working with clients to turn ideas into reality.</p>
         </div>
       </div>
     </section>

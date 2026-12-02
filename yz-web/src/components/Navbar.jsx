@@ -42,6 +42,7 @@ function Navbar() {
         <Link to="/#about" onClick={closeMenu}>About</Link>
         <Link to="/#contact" onClick={closeMenu}>Contact</Link>
         <Link to="/systems" onClick={closeMenu}>Systems</Link>
+        <Link to="/pricing" onClick={closeMenu}>Pricing</Link>
       </div>
     </nav>
   );

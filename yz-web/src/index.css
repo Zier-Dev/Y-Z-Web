@@ -429,6 +429,16 @@ button {
   gap: 15px;
 }
 
+.footer-links a{
+  color: #999;
+  font-size: 13px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
 .footer-links h4 {
   font-size: 11px;
   letter-spacing: 1.5px;
@@ -585,4 +595,11 @@ button {
 
 .click-link a span {
   white-space: nowrap;
+}
+
+.about-statement{
+  margin-top: 45px;
+  color: #000000;
+  line-height: 1.9;
+  font-size: 20px;
 }

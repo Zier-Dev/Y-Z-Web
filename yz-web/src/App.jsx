@@ -8,6 +8,7 @@ import Services from "./pages/Services";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Systems from "./pages/Systems";
+import Pricing from "./pages/Pricing";
 
 import "./App.css";
 
@@ -30,6 +31,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/systems" element={<Systems />} />
+        <Route path="/pricing" element={<Pricing />} />
       </Routes>
 
       <Footer />
