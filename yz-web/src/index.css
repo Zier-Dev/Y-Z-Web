@@ -70,6 +70,12 @@ button {
   color: #111;
 }
 
+.contact-word{
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
 /* HERO */
 
 .hero {
@@ -603,3 +609,4 @@ button {
   line-height: 1.9;
   font-size: 20px;
 }
+

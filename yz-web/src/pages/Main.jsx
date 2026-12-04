@@ -15,7 +15,7 @@ function Main() {
 
         <p>
           We create affordable and reliable software solutions
-          that help businesses simplify their operations,
+          that help businesses simplify their daily tasks,
           improve productivity, and grow.
         </p>
 
@@ -45,8 +45,7 @@ function Main() {
           <h2>Ideas into<br />Solutions.</h2>
 
           <p>
-            Thoughtful software designed around
-            your business needs.
+            Planned software that is designed to meet your business needs, developed with the latest technologies, and delivered on time.
           </p>
 
           <div className="card-line"></div>

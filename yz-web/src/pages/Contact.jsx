@@ -20,7 +20,6 @@ function Contact() {
         </p>
 
         <div
-          className="btn-light"
         >
           Contact Us ↗
          

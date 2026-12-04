@@ -49,14 +49,6 @@ function Footer() {
         </div>
 
         <div className="footer-links">
-          <h4>OUR SERVICES</h4>
-          <a href="#services">Business Websites</a>
-          <a href="#services">Management Systems</a>
-          <a href="#services">POS Systems</a>
-          <a href="#services">Custom Software</a>
-        </div>
-
-        <div className="footer-links">
           <h4>GET IN TOUCH</h4>
            <a href="https://www.facebook.com/profile.php?id=61596883330130" target="_blank" rel="noreferrer">
                       <FaFacebook />
