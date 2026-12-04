@@ -1,37 +1,24 @@
+
 import logo from "../assets/Y&Z_LogoOnly.png";
-import { Link, useLocation } from "react-router-dom";
-import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 import { FaFacebook } from "react-icons/fa";
 import { SiGmail } from "react-icons/si";
 
 function Footer() {
- const [menuOpen, setMenuOpen] = useState(false);
-  const location = useLocation();
-
-  const closeMenu = () => setMenuOpen(false);
-
-  useEffect(() => {
-    if (location.pathname === "/" && location.hash) {
-      requestAnimationFrame(() => {
-        document.getElementById(location.hash.slice(1))?.scrollIntoView({
-          behavior: "smooth",
-        });
-      });
-    }
-  }, [location]);
-
-
-
-
-
   return (
     <footer className="footer">
       <div className="footer-main">
+
+        {/* BRAND */}
         <div className="footer-brand">
-          <a href="#home" className="footer-logo">
-            <img  className ="icon_logo" src={logo} alt="Y&Z Studios Logo" />
-            Y&Z Studios
-          </a>
+          <Link to="/" className="footer-logo">
+            <img
+              className="icon_logo"
+              src={logo}
+              alt="Y&Z Studios Logo"
+            />
+            <span>Y&Z Studios</span>
+          </Link>
 
           <p>
             Building better solutions, one business
@@ -39,38 +26,49 @@ function Footer() {
           </p>
         </div>
 
+        {/* QUICK LINKS */}
         <div className="footer-links">
           <h4>QUICK LINKS</h4>
-          <a href="#home">Home</a>
-          <a href="#services">Services</a>
-          <a href="#about">About Us</a>
-          <a href="#contact">Contact</a>
-        <Link to="/systems" onClick={closeMenu}>Systems</Link>
+
+          <Link to="/">Home</Link>
+          <Link to="/#services">Services</Link>
+          <Link to="/#about">About Us</Link>
+          <Link to="/#contact">Contact</Link>
+          <Link to="/systems">Systems</Link>
+          <Link to="/pricing">Pricing</Link>
         </div>
 
+        {/* CONTACT */}
         <div className="footer-links">
           <h4>GET IN TOUCH</h4>
-           <a href="https://www.facebook.com/profile.php?id=61596883330130" target="_blank" rel="noreferrer">
-                      <FaFacebook />
-                      <span>Facebook</span>
-                    </a>
-            <a
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=yz.digistudios@gmail.com"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <SiGmail />
-                <span>Gmail</span>
-              </a>
 
-         
+          <a
+            href="https://www.facebook.com/profile.php?id=61596883330130"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <FaFacebook />
+            <span>Facebook</span>
+          </a>
+
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=yz.digistudios@gmail.com"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <SiGmail />
+            <span>Gmail</span>
+          </a>
         </div>
-
 
       </div>
 
+      {/* COPYRIGHT */}
       <div className="footer-bottom">
-        <p>© {new Date().getFullYear()} Y&Z Studios. All rights reserved.</p>
+        <p>
+          © {new Date().getFullYear()} Y&Z Studios. All rights reserved.
+        </p>
+
         <p>Designed with purpose. Built with passion.</p>
       </div>
     </footer>
