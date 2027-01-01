@@ -19,6 +19,10 @@ function Contact() {
           ideas into working software.
         </p>
 
+         <p>
+          Free Online Consultation for your business needs
+        </p>
+
         <div
         >
           Contact Us ↗

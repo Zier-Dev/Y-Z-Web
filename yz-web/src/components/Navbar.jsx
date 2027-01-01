@@ -24,7 +24,7 @@ function Navbar() {
     <nav className="navbar">
       <Link to="/" className="nav-logo" onClick={closeMenu}>
         <img className="icon_logo" src={logo} alt="Y&Z Studios Logo" />
-        <span>Y&Z Studios</span>
+        <span>YZ Software</span>
       </Link>
 
       <button
@@ -41,7 +41,7 @@ function Navbar() {
         <Link to="/#services" onClick={closeMenu}>Services</Link>
         <Link to="/#about" onClick={closeMenu}>About</Link>
         <Link to="/#contact" onClick={closeMenu}>Contact</Link>
-        <Link to="/systems" onClick={closeMenu}>Systems</Link>
+      {/* <Link to="/systems" onClick={closeMenu}>Systems</Link> */}
         <Link to="/pricing" onClick={closeMenu}>Pricing</Link>
       </div>
     </nav>

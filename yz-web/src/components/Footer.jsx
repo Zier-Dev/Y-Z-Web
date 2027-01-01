@@ -17,7 +17,7 @@ function Footer() {
               src={logo}
               alt="Y&Z Studios Logo"
             />
-            <span>Y&Z Studios</span>
+            <span>YZ Software</span>
           </Link>
 
           <p>
@@ -34,7 +34,7 @@ function Footer() {
           <Link to="/#services">Services</Link>
           <Link to="/#about">About Us</Link>
           <Link to="/#contact">Contact</Link>
-          <Link to="/systems">Systems</Link>
+         {/* <Link to="/systems">Systems</Link>*/}
           <Link to="/pricing">Pricing</Link>
         </div>
 

@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "yz-studios"
-  }
+    "default": "yz-studios",
+    "newsite": "yz-software"
+  },
+  "targets": {},
+  "etags": {}
 }

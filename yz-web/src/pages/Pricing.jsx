@@ -21,17 +21,15 @@ const pricingData = [
   {
     title: "Cafe & Restaurant Website Package",
     description: "Showcase your food, menu, and business online.",
-    price: "₱16,000",
+    price: "₱18,000",
     suffix: "starting at",
     features: [
-      "Everything from the Landing Page Website Package",
-      "Tablet and Computer Friendly ordering interface",
+      "Phone, Tablet and Computer Friendly ordering interface",
       "Digital menu",
       "Admin Dashboard for managing orders and menu items",
       "Daily sales overview",
       "Food Management system",
       "Staff Management system",
-
     ],
 
   },
@@ -41,11 +39,11 @@ const pricingData = [
     price: "₱12,000",
     suffix: "starting at",
     features: [
-      "Everything from the Landing Page Website Package",
       "Customer records",
       "Order status tracking",
       "Daily sales reports",
       "Admin Dashboard",
+      "Laundry Tracker for customers",
       "Pending and completed orders",
     ],
   },
@@ -56,7 +54,6 @@ const pricingData = [
     price: "₱16,000",
     suffix: "starting at",
     features: [
-      "Everything from the Landing Page Website Package",
       "Gym management system",
       "Member registration",
       "Membership management",
@@ -65,13 +62,25 @@ const pricingData = [
       "Basic reports",
     ],
   },
+    {
+  title: "Tenant Management System",
+  description: "Manage rental properties, tenants, payments, and maintenance in one application.",
+  price: "₱12,000",
+  suffix: "starting at",
+  features: [
+    "Tenant registration and management",
+    "Rental property and space management",
+    "Rent payment tracking",
+    "Owner notifications",
+    "Basic reports and dashboard",
+  ],
+},
   {
     title: "Custom Management System Package",
     description: "A system designed around your business operations.",
-    price: "₱3000 - ₱12,000+",
+    price: "₱12,000+",
     suffix: "starting at",
     features: [
-      "Everything from the Landing Page Website Package",
       "Custom system dashboard",
       "What your ideas want",
       "Data management",
